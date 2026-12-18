@@ -1,0 +1,17 @@
+{
+  "name": "streaming-panel",
+  "private": true,
+  "description": "Panel Streaming: frontend en Next.js y backend en Elysia (monorepo pnpm).",
+  "scripts": {
+    "dev": "pnpm --parallel --filter ./frontend --filter ./backend dev",
+    "dev:frontend": "pnpm --filter ./frontend dev",
+    "dev:backend": "pnpm --filter ./backend dev",
+    "build": "pnpm --filter ./frontend build",
+    "typecheck": "pnpm --filter ./backend typecheck && pnpm --filter ./frontend exec tsc --noEmit",
+    "lint": "pnpm --filter ./frontend lint"
+  },
+  "packageManager": "pnpm@12.9.1",
+  "engines": {
+    "node": ">=20"
+  }
+}

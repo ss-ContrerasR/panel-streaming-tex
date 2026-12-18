@@ -1,0 +1,7 @@
+# Monorepo con pnpm: frontend (Next.js) y backend (Elysia).
+packages:
+  - frontend
+  - backend
+minimumReleaseAgeExclude:
+  - '@base-ui/react@1.10.0'
+  - '@base-ui/utils@0.6.0'
